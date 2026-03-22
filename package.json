@@ -1,0 +1,56 @@
+{
+  "name": "@joemccann/pi-exa",
+  "version": "1.0.0",
+  "description": "Exa AI semantic search and similarity tools for pi coding agent — search the web by meaning, find similar pages, filter by domain/date/category",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "pi-package",
+    "pi",
+    "pi-coding-agent",
+    "extension",
+    "skill",
+    "exa",
+    "exa-ai",
+    "semantic-search",
+    "web-search",
+    "search"
+  ],
+  "author": "Joe McCann",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/joemccann/pi-exa"
+  },
+  "bugs": {
+    "url": "https://github.com/joemccann/pi-exa/issues"
+  },
+  "homepage": "https://github.com/joemccann/pi-exa#readme",
+  "files": [
+    "extensions/",
+    "skills/",
+    "README.md",
+    "LICENSE"
+  ],
+  "peerDependencies": {
+    "@mariozechner/pi-coding-agent": "*",
+    "@mariozechner/pi-ai": "*",
+    "@sinclair/typebox": "*"
+  },
+  "pi": {
+    "extensions": [
+      "./extensions/index.ts"
+    ],
+    "skills": [
+      "./skills"
+    ]
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "test:unit": "node --test tests/unit/*.test.js",
+    "test:package": "node --test tests/package.test.js",
+    "test:skill": "node --test tests/skill.test.js",
+    "test:extension": "node --test tests/extension.test.js",
+    "validate": "npm test",
+    "prepublishOnly": "npm test"
+  }
+}
